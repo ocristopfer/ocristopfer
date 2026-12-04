@@ -2,11 +2,11 @@
 <rect x="0.5" y="0.5" width="799" height="259" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <text x="24" y="40" font-size="18" font-weight="600" fill="#1f2328">Cristopfer Luis</text>
 <text x="776" y="40" font-size="12" text-anchor="end" fill="#59636e">@ocristopfer · contributions and commits: last 12 months</text>
-<text x="24.0" y="100" font-size="28" font-weight="600" fill="#1f2328">86</text>
+<text x="24.0" y="100" font-size="28" font-weight="600" fill="#1f2328">87</text>
 <text x="24.0" y="122" font-size="12" fill="#59636e">Stars</text>
-<text x="149.3" y="100" font-size="28" font-weight="600" fill="#1f2328">409</text>
+<text x="149.3" y="100" font-size="28" font-weight="600" fill="#1f2328">410</text>
 <text x="149.3" y="122" font-size="12" fill="#59636e">Contributions</text>
-<text x="274.7" y="100" font-size="28" font-weight="600" fill="#1f2328">287</text>
+<text x="274.7" y="100" font-size="28" font-weight="600" fill="#1f2328">288</text>
 <text x="274.7" y="122" font-size="12" fill="#59636e">Commits</text>
 <text x="400.0" y="100" font-size="28" font-weight="600" fill="#1f2328">58</text>
 <text x="400.0" y="122" font-size="12" fill="#59636e">Pull requests</text>
@@ -18,8 +18,8 @@
 <text x="24" y="174" font-size="12" font-weight="600" fill="#59636e">Top languages</text>
 <clipPath id="bar"><rect x="24" y="184" width="356" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="184" width="259.35" height="8" fill="#3572A5"/>
-<rect x="282.85" y="184" width="37.87" height="8" fill="#89e051"/>
+<rect x="24.00" y="184" width="259.34" height="8" fill="#3572A5"/>
+<rect x="282.84" y="184" width="37.88" height="8" fill="#89e051"/>
 <rect x="320.22" y="184" width="19.44" height="8" fill="#e34c26"/>
 <rect x="339.16" y="184" width="13.83" height="8" fill="#012456"/>
 <rect x="352.49" y="184" width="11.10" height="8" fill="#f1e05a"/>
@@ -90,5 +90,5 @@
 <rect x="749.13" y="230.42" width="4.70" height="9.58" rx="1" fill="#0969da" fill-opacity="0.51"/>
 <rect x="755.85" y="235.21" width="4.70" height="4.79" rx="1" fill="#0969da" fill-opacity="0.45"/>
 <rect x="762.57" y="238.00" width="4.70" height="2.00" rx="1" fill="#0969da" fill-opacity="0.25"/>
-<rect x="769.28" y="233.22" width="4.70" height="6.78" rx="1" fill="#0969da" fill-opacity="0.48"/>
+<rect x="769.28" y="231.70" width="4.70" height="8.30" rx="1" fill="#0969da" fill-opacity="0.49"/>
 </svg>
