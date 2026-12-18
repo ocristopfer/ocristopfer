@@ -4,11 +4,11 @@
 <text x="776" y="40" font-size="12" text-anchor="end" fill="#59636e">@ocristopfer · contributions and commits: last 12 months</text>
 <text x="24.0" y="100" font-size="28" font-weight="600" fill="#1f2328">88</text>
 <text x="24.0" y="122" font-size="12" fill="#59636e">Stars</text>
-<text x="149.3" y="100" font-size="28" font-weight="600" fill="#1f2328">414</text>
+<text x="149.3" y="100" font-size="28" font-weight="600" fill="#1f2328">418</text>
 <text x="149.3" y="122" font-size="12" fill="#59636e">Contributions</text>
-<text x="274.7" y="100" font-size="28" font-weight="600" fill="#1f2328">289</text>
+<text x="274.7" y="100" font-size="28" font-weight="600" fill="#1f2328">291</text>
 <text x="274.7" y="122" font-size="12" fill="#59636e">Commits</text>
-<text x="400.0" y="100" font-size="28" font-weight="600" fill="#1f2328">60</text>
+<text x="400.0" y="100" font-size="28" font-weight="600" fill="#1f2328">62</text>
 <text x="400.0" y="122" font-size="12" fill="#59636e">Pull requests</text>
 <text x="525.3" y="100" font-size="28" font-weight="600" fill="#1f2328">9</text>
 <text x="525.3" y="122" font-size="12" fill="#59636e">Repositories</text>
@@ -18,25 +18,25 @@
 <text x="24" y="174" font-size="12" font-weight="600" fill="#59636e">Top languages</text>
 <clipPath id="bar"><rect x="24" y="184" width="356" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="184" width="259.28" height="8" fill="#3572A5"/>
-<rect x="282.78" y="184" width="37.87" height="8" fill="#89e051"/>
-<rect x="320.15" y="184" width="19.44" height="8" fill="#e34c26"/>
-<rect x="339.09" y="184" width="13.83" height="8" fill="#012456"/>
-<rect x="352.42" y="184" width="11.10" height="8" fill="#f1e05a"/>
-<rect x="363.01" y="184" width="17.49" height="8" fill="#8b949e"/>
+<rect x="24.00" y="184" width="259.87" height="8" fill="#3572A5"/>
+<rect x="283.37" y="184" width="37.05" height="8" fill="#89e051"/>
+<rect x="319.93" y="184" width="19.16" height="8" fill="#e34c26"/>
+<rect x="338.58" y="184" width="13.54" height="8" fill="#012456"/>
+<rect x="351.62" y="184" width="10.97" height="8" fill="#f1e05a"/>
+<rect x="362.09" y="184" width="18.41" height="8" fill="#8b949e"/>
 </g>
 <circle cx="29" cy="210" r="5" fill="#3572A5" stroke="#59636e" stroke-opacity="0.5"/>
-<text x="39" y="214" font-size="12" fill="#1f2328">Python <tspan fill="#59636e">72.7%</tspan></text>
+<text x="39" y="214" font-size="12" fill="#1f2328">Python <tspan fill="#59636e">72.9%</tspan></text>
 <circle cx="151" cy="210" r="5" fill="#89e051" stroke="#59636e" stroke-opacity="0.5"/>
-<text x="161" y="214" font-size="12" fill="#1f2328">Shell <tspan fill="#59636e">10.5%</tspan></text>
+<text x="161" y="214" font-size="12" fill="#1f2328">Shell <tspan fill="#59636e">10.3%</tspan></text>
 <circle cx="273" cy="210" r="5" fill="#e34c26" stroke="#59636e" stroke-opacity="0.5"/>
-<text x="283" y="214" font-size="12" fill="#1f2328">HTML <tspan fill="#59636e">5.3%</tspan></text>
+<text x="283" y="214" font-size="12" fill="#1f2328">HTML <tspan fill="#59636e">5.2%</tspan></text>
 <circle cx="29" cy="232" r="5" fill="#012456" stroke="#59636e" stroke-opacity="0.5"/>
 <text x="39" y="236" font-size="12" fill="#1f2328">PowerShell <tspan fill="#59636e">3.7%</tspan></text>
 <circle cx="151" cy="232" r="5" fill="#f1e05a" stroke="#59636e" stroke-opacity="0.5"/>
-<text x="161" y="236" font-size="12" fill="#1f2328">JavaScript <tspan fill="#59636e">3.0%</tspan></text>
+<text x="161" y="236" font-size="12" fill="#1f2328">JavaScript <tspan fill="#59636e">2.9%</tspan></text>
 <circle cx="273" cy="232" r="5" fill="#8b949e" stroke="#59636e" stroke-opacity="0.5"/>
-<text x="283" y="236" font-size="12" fill="#1f2328">Other <tspan fill="#59636e">4.8%</tspan></text>
+<text x="283" y="236" font-size="12" fill="#1f2328">Other <tspan fill="#59636e">5.0%</tspan></text>
 <text x="420" y="174" font-size="12" font-weight="600" fill="#59636e">Contributions per week</text>
 <rect x="420.00" y="230.42" width="4.70" height="9.58" rx="1" fill="#0969da" fill-opacity="0.51"/>
 <rect x="426.72" y="238.00" width="4.70" height="2.00" rx="1" fill="#0969da" fill-opacity="0.25"/>
@@ -90,5 +90,5 @@
 <rect x="749.13" y="238.00" width="4.70" height="2.00" rx="1" fill="#0969da" fill-opacity="0.25"/>
 <rect x="755.85" y="230.42" width="4.70" height="9.58" rx="1" fill="#0969da" fill-opacity="0.51"/>
 <rect x="762.57" y="235.21" width="4.70" height="4.79" rx="1" fill="#0969da" fill-opacity="0.45"/>
-<rect x="769.28" y="233.22" width="4.70" height="6.78" rx="1" fill="#0969da" fill-opacity="0.48"/>
+<rect x="769.28" y="228.26" width="4.70" height="11.74" rx="1" fill="#0969da" fill-opacity="0.53"/>
 </svg>
